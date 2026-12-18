@@ -1,0 +1,13 @@
+openssl_conf = openssl_init
+
+[openssl_init]
+ssl_conf = ssl_sect
+
+[ssl_sect]
+system_default = system_default_sect
+
+[system_default_sect]
+MinProtocol = TLSv1.2
+CipherString = ECDHE-RSA-AES128-SHA:AES256-SHA:DEFAULT@SECLEVEL=1
+Ciphersuites = TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256
+Groups = X25519MLKEM768:X25519:secp256r1

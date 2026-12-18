@@ -1,0 +1,6 @@
+Port 2222
+HostKey /etc/ssh/ssh_host_ed25519_key
+KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,curve25519-sha256
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+PermitRootLogin no

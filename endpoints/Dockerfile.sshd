@@ -1,0 +1,4 @@
+FROM alpine:3.22
+RUN apk add --no-cache openssh-server && ssh-keygen -q -t ed25519 -N "" -f /etc/ssh/ssh_host_ed25519_key
+COPY sshd_pqc_config sshd_classic_config /etc/ssh/
+EXPOSE 2222 2223

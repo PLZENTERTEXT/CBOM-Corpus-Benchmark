@@ -1,0 +1,10 @@
+{
+  "name": "crypto-demo-js",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "jsonwebtoken": "9.0.2"
+  }
+}
